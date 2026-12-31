@@ -1,0 +1,374 @@
+.nav .pricingLink,
+.planNotice,
+.handoff summary {
+  color: var(--purple);
+}
+.nav .pricingLink {
+  background: var(--soft);
+  padding: 7px 10px;
+}
+.nav .pricingLink strong {
+  font-size: 0.77rem;
+  border-left: 1px solid color-mix(in srgb, var(--purple) 28%, transparent);
+  padding-left: 8px;
+  font-weight: 600;
+}
+.planNotice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  background: var(--soft);
+  padding: 5px 3%;
+  font-weight: 570;
+}
+dialog:has(.planBody) {
+  width: min(950px, 95%);
+  scrollbar-width: thin;
+}
+dialog:has(.confirmation) {
+  width: min(475px, 95%);
+}
+dialog:has(.planBody) section {
+  padding: 28px 32px;
+}
+dialog:has(.planBody) h2 {
+  font-size: 1.7rem;
+}
+.planBody small,
+.planBody p,
+.priceTag small,
+.handoff small,
+.brandTools small {
+  color: var(--muted);
+  font-size: 0.87rem;
+  line-height: 1.45;
+  font-weight: 450;
+  letter-spacing: 0;
+}
+.planHead,
+.cycles,
+.single,
+.orderline,
+.tiers li,
+.model summary,
+.tiers h3,
+.swatches,
+.profile,
+.sampleBrand,
+.handoff summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.planHead,
+.single,
+.orderline,
+.sampleBrand,
+.profile {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.planHead small {
+  display: block;
+}
+.cycles {
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  gap: 3px;
+}
+.cycles button {
+  padding: 8px 12px;
+  font-size: 0.86rem;
+  gap: 7px;
+}
+.cycles button[aria-pressed="true"] {
+  box-shadow: 0 1px 5px #11112922;
+  background: var(--card);
+}
+.cycles span {
+  background: var(--soft);
+  color: var(--purple);
+  font-size: 0.74rem;
+  border-radius: 5px;
+  padding: 2px 6px;
+}
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 20px 0 10px;
+}
+.tiers article {
+  border: 1px solid var(--line);
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.tiers .pro {
+  border-color: var(--purple);
+  background: linear-gradient(155deg, var(--soft), var(--card) 64%);
+  box-shadow: 0 2px 8px #553acc14;
+}
+.tiers h3 {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+}
+.tiers h3 svg,
+.tiers li svg,
+.single button,
+.model summary svg:first-child,
+.totals strong {
+  color: var(--purple);
+  flex-shrink: 0;
+}
+.priceTag {
+  font-size: 2rem;
+  letter-spacing: -0.06em;
+  font-weight: 750;
+  margin-top: 18px;
+  line-height: 1.2;
+}
+.tiers ul {
+  padding: 17px 0 0;
+  margin: 17px 0 21px;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 11px;
+  font-size: 0.855rem;
+}
+.tiers button {
+  margin-top: auto;
+  min-height: 44px;
+}
+.chooseplan {
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+.tiers button:disabled {
+  opacity: 1;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px dashed var(--line);
+}
+.single {
+  font-size: 0.9rem;
+  padding: 4px 0 9px;
+}
+.single button {
+  padding-right: 0;
+}
+.planBody .limit {
+  font-weight: 550;
+  color: var(--purple);
+  background: var(--soft);
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 0;
+}
+.model {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  padding-top: 16px;
+}
+.model summary,
+.handoff summary {
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+.model summary svg:last-child,
+.handoff summary svg:last-child {
+  margin-left: auto;
+}
+.model[open] summary svg:last-child,
+.handoff[open] summary svg:last-child {
+  transform: rotate(90deg);
+}
+.modelFields,
+.totals {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  font-size: 0.82rem;
+}
+.modelFields input {
+  padding: 9px 12px;
+}
+.totals {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 14px;
+  border-radius: 12px;
+  padding: 15px;
+  background: var(--soft);
+}
+.totals strong {
+  display: block;
+  font-size: 1.2rem;
+  overflow-wrap: anywhere;
+}
+.model p:last-child {
+  margin-bottom: 0;
+}
+.confirmation .link {
+  margin: 18px 0 0;
+  padding: 0;
+}
+.confirmation h3 {
+  font-size: 1.3rem;
+}
+.orderline {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  font-size: 0.92rem;
+}
+.confirmation .primary {
+  width: 100%;
+}
+.brandTools,
+.handoff {
+  margin-top: 16px;
+  border-radius: 15px;
+  padding: 16px 20px;
+}
+.brandTools {
+  background: var(--bg);
+}
+.sampleBrand {
+  border-left: 4px solid;
+  padding-left: 10px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.swatches {
+  flex-wrap: wrap;
+  margin-top: 10px;
+  gap: 5px;
+}
+.swatches span {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+}
+.swatches button {
+  font-size: 0.8rem;
+  color: var(--text);
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+}
+.swatches button[aria-pressed="true"] {
+  border-color: var(--purple);
+}
+.brandTools small,
+.handoff small {
+  display: block;
+}
+.profile {
+  border-top: 1px solid var(--line);
+  margin-top: 10px;
+}
+.profile button:first-child {
+  overflow-wrap: anywhere;
+  max-width: 75%;
+}
+.handoff label:not(.reviewCheck) {
+  display: block;
+  font-weight: 580;
+}
+.handoff textarea,
+.handoff input {
+  margin: 8px 0;
+}
+.handoff .reviewCheck {
+  font-size: 0.9rem;
+  gap: 8px;
+  cursor: pointer;
+}
+.reviewCheck input {
+  accent-color: var(--purple);
+  width: 17px;
+  height: 17px;
+}
+.handoff small {
+  margin-bottom: 12px;
+}
+@media (max-width: 810px) {
+  .tiers {
+    gap: 8px;
+  }
+  .tiers article {
+    padding: 14px;
+  }
+  .tiers ul {
+    font-size: 0.79rem;
+  }
+  .tiers small {
+    font-size: 0.8rem;
+  }
+}
+@media (max-width: 720px) {
+  .aboutText,
+  .pricingLink svg,
+  .nav .pricingLink strong {
+    display: none;
+  }
+  .nav .pricingLink {
+    padding: 7px 10px;
+  }
+  .tiers {
+    grid-template-columns: 1fr;
+  }
+  .tiers ul {
+    margin: 12px 0;
+    padding-top: 12px;
+    gap: 5px;
+    font-size: 0.87rem;
+  }
+  .priceTag {
+    margin-top: 10px;
+    font-size: 1.7rem;
+  }
+  dialog:has(.planBody) section {
+    padding: 18px 15px;
+  }
+  dialog:has(.planBody) h2 {
+    font-size: 1.35rem;
+  }
+  .cycles {
+    margin-top: 6px;
+  }
+  .cycles button {
+    padding: 6px 7px;
+    font-size: 0.79rem;
+  }
+  .modelFields {
+    grid-template-columns: 1fr 1fr;
+  }
+  .totals {
+    grid-template-columns: 1fr;
+  }
+  .planNotice {
+    font-size: 0.82rem;
+    gap: 5px;
+  }
+  .single {
+    gap: 0;
+  }
+}
+.model summary::after,
+.handoff summary::after {
+  display: none;
+}
+.dark .sampleBrand {
+  background: white;
+  border-radius: 6px;
+  padding: 10px;
+}
+.dark .sampleBrand small {
+  color: #55546b;
+}
