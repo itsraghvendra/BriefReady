@@ -2,7 +2,8 @@
 NullAssumption · Solo hackathon entry · Round 2
 
 Turn one English client request into a brief, a checklist and a short reply.
-[Use the application](https://briefready-nullassumption.contentturaco128.chatgpt.site/) or [browse the source](https://briefready-nullassumption.contentturaco128.chatgpt.site/source/).
+
+**[Open BriefReady on Vercel](https://brief-ready-7sn5.vercel.app/)** · [GitHub repository](https://github.com/itsraghvendra/BriefReady) · [Plans and pricing](https://brief-ready-7sn5.vercel.app/#plans)
 
 ## Demo login
 Select **Continue as demo user** to open the editor. The sample email `demo@briefready.example` and the public code `BR2027` are prefilled. Choose **Restore demo details** if either value has changed. Only use the supplied example values. No registration is needed.
@@ -11,15 +12,22 @@ This is a browser-only walkthrough. The sample values are visible to everyone. T
 
 Choose **Sign out** and confirm **Sign out and clear** to discard the request, drafts, revision history, studio profiles and plan usage. Refreshing also starts a new demo. Copied text and downloaded files remain on the device.
 
-## Run from a clean checkout
-Use Node.js 24 with npm. No accounts, keys, environment variables, database or remote model are needed. Extract the source ZIP or clone the downloaded Git bundle with `git clone BriefReady.bundle BriefReady`. In the folder containing package.json run:
+## Run locally
+
+Use Node.js 24 with npm. No accounts, API keys, environment variables, database or remote model are required.
 
 ```sh
+git clone https://github.com/itsraghvendra/BriefReady.git
+cd BriefReady
 npm ci
 npm start
 ```
 
-Open the local URL printed by Vite. To validate and deploy the static build:
+Open the local URL printed by Vite. If you downloaded the ZIP from GitHub, extract it and run `npm ci` and `npm start` in the folder containing `package.json`.
+
+## Test and preview the production build
+
+Stop the development server with Ctrl+C, then run these commands in the project folder.
 
 ```sh
 npm test
@@ -27,10 +35,10 @@ npm run build
 npm run preview
 ```
 
-Serve dist/ at the web root using HTTPS for the clipboard. The footer links to the published source. The optional release script is only for the project owner after checking history for sensitive data. It exports the whole main branch, including its history. It is not needed for local builds.
+The preview runs locally. Vercel hosts the [live application](https://brief-ready-7sn5.vercel.app/) using the static files that `npm run build` writes to `dist/`. The production footer links to the [GitHub repository](https://github.com/itsraghvendra/BriefReady).
 
 ## Subscription demo
-[Open Plans and pricing](https://briefready-nullassumption.contentturaco128.chatgpt.site/#plans) or select Plans in the header. This is a local simulation. A tab represents one billing period. Refreshing clears the plan, usage, saved studio profiles and drafts. Nothing is billed, persisted, shared or renewed.
+[Open Plans and pricing](https://brief-ready-7sn5.vercel.app/#plans) or select Plans in the header. This is a local simulation. A tab represents one billing period. Refreshing clears the plan, usage, saved studio profiles and drafts. Nothing is billed, persisted, shared or renewed.
 
 - Free includes five valid new briefs. Corrections, follow-ups, restores, copies and exports do not consume credits. Start over clears the brief while retaining usage. Try adding an extra brief for ₹29 after the allowance is used.
 - Pro (₹299 monthly or ₹2,990 annually) unlocks unlimited new briefs, tab-local studio profiles and PDF colour themes under Export brief. Save a profile, reopen Export brief and select Use to apply it.
@@ -76,7 +84,9 @@ src/main.tsx holds transient React state and renders plain text. src/review.ts i
 The app sends no pasted text to an API and keeps the last five review snapshots in tab memory only. Hosting can log page requests. Redact sensitive data before use. The device clipboard is separate from the page. Refresh clears work. No client communication is sent automatically.
 
 ## What changed from the plan
-The organiser made Round 2 the final round, so implementation, validation and handoff share the 48-hour window. ChatGPT Sites replaces proposed Vercel hosting. A self-hosted repository viewer and Git bundle replace GitHub. The review now previews changes before applying them. Unchanged tasks keep their edits and completion if the same supporting sentence survives. Manual flags persist on matching evidence. Changed brief or question sets regenerate as a whole. Restore previous recovers the earlier review. It labels the edited brief as a whole and flags checklist changes individually. The new review tools extend the original paste, clarify and export flow. No external AI model runs in the product. Billing, persistent accounts and shared workspaces remain outside this release.
+The organiser made Round 2 the final round, so implementation, validation and handoff share the 48-hour window. The final release follows the original hosting plan. Vercel serves the live app and GitHub hosts the source code.
+
+Users can now preview changes before applying them. Unchanged tasks keep their edits and completion if the same supporting sentence survives. Manual flags persist on matching evidence. Changed brief or question sets regenerate as a whole. Restore previous recovers the earlier review. It labels the edited brief as a whole and flags checklist changes individually. The new review tools extend the original paste, clarify and export flow. No external AI model runs in the product. Billing, persistent accounts and shared workspaces remain outside this release.
 
 ## Evidence and limits
 Run npm test to reproduce 105 automated checks. There are 78 logic and document checks including 20 fictional scope fixtures and a multipage PDF test, plus 27 React Testing Library checks in jsdom. The latter simulate clipboard access and browser dialogs. Earlier manual Chrome preview checks included blank input, an example, generated evidence, copy feedback, reordering, a proposed edit, reset and the short request. Additional checks covered conflict prioritisation, the text download, generated client message and simulated widths of 320 and 390 CSS pixels. No physical phone test or saved print output is claimed. No live freelancer pilot or measured time saving is claimed.
