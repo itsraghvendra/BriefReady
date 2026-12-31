@@ -621,9 +621,9 @@ function DemoSession({
           <a
             target="_blank"
             rel="noreferrer"
-            href="https://briefready-nullassumption.contentturaco128.chatgpt.site/source/"
+            href="https://github.com/itsraghvendra/BriefReady"
           >
-            Source code
+            Source code on GitHub
           </a>
         )}
       </footer>
